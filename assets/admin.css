@@ -1,0 +1,72 @@
+/* DomainLaurel admin styles (dashboard widget + settings page). */
+
+.domainlaurel-summary {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin: 12px 0;
+}
+
+.domainlaurel-grade {
+	flex: 0 0 auto;
+	width: 72px;
+	height: 72px;
+	border-radius: 12px;
+	background: #1c1c1c;
+	font-size: 44px;
+	font-weight: 800;
+	line-height: 72px;
+	text-align: center;
+}
+
+.domainlaurel-grade-good {
+	color: #22c55e;
+}
+
+.domainlaurel-grade-warn {
+	color: #f59e0b;
+}
+
+.domainlaurel-grade-bad {
+	color: #ef4444;
+}
+
+.domainlaurel-score {
+	font-size: 16px;
+	margin: 0 0 4px;
+}
+
+.domainlaurel-checks {
+	margin: 12px 0;
+}
+
+.domainlaurel-check {
+	margin: 0 0 8px;
+}
+
+.domainlaurel-check-icon {
+	display: inline-block;
+	width: 18px;
+	font-weight: 700;
+	text-align: center;
+}
+
+.domainlaurel-check-pass .domainlaurel-check-icon {
+	color: #00a32a;
+}
+
+.domainlaurel-check-warn .domainlaurel-check-icon {
+	color: #dba617;
+}
+
+.domainlaurel-check-fail .domainlaurel-check-icon {
+	color: #d63638;
+}
+
+.domainlaurel-actions {
+	margin: 14px 0 8px;
+}
+
+.domainlaurel-rescan {
+	margin: 4px 0 8px;
+}
